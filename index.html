@@ -43,11 +43,11 @@
     <button onclick="submitInfo()">제보하기</button>
 </div>
 
-<script type="text/javascript" src="//dapi.kakao.com/v2/maps/sdk.js?appkey=YOUR_KAKAO_JS_KEY"></script>
+<script type="text/javascript" src="//dapi.kakao.com/v2/maps/sdk.js?appkey=b1bbbe10ca8c90cd717940a2e3dd17d5"></script>
 <script>
     // 1. Supabase 설정 (본인의 정보로 교체)
-    const SUPABASE_URL = 'YOUR_SUPABASE_URL';
-    const SUPABASE_KEY = 'YOUR_SUPABASE_ANON_KEY';
+    const SUPABASE_URL = 'https://dwfdinsmiqnbhzsldvws.supabase.co';
+    const SUPABASE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImR3ZmRpbnNtaXFuYmh6c2xkdndzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzY4NDkwNzIsImV4cCI6MjA5MjQyNTA3Mn0.G-C3PNUKZ-H1bj4u2noQqgA_649wm6HdnH4X6SKJKHg';
     const supabase = dashboardsupabase.createClient(SUPABASE_URL, SUPABASE_KEY);
 
     // 2. 지도 초기화 (안암역 중심)
@@ -108,7 +108,7 @@
         const lng = document.getElementById('lng').value;
 
         if (!shop_name || !price || !lat) {
-            alert("모든 정보를 입력하고 지도를 클릭해라.");
+            alert("모든 정보를 입력하고 지도를 클릭하세.");
             return;
         }
 
@@ -119,7 +119,7 @@
         if (error) {
             alert("오류 발생: " + error.message);
         } else {
-            alert("제보 완료! 어드민 승인 후 지도에 나타난다.");
+            alert("제보 완료! 관리자 승인 후 지도에 나타납니다.");
             location.reload();
         }
     }
